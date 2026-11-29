@@ -202,6 +202,8 @@ Notes:
 
 ### 3.3 sfg-mobile (React Native)
 
+The detailed mobile plan, with recommended stack and open decisions, is in [mobile-plan.md](mobile-plan.md).
+
 - React Native with TypeScript for Android and iOS (Expo with a custom dev client is an option, **[Open] Q7**).
 - Same feature set as web; document capture from files and, if confirmed, from the camera (Q4).
 - **Auth:** OIDC Authorization Code + PKCE via the system browser (AppAuth). Refresh tokens stored in the iOS Keychain / Android Keystore only; short-lived access tokens kept in memory. Optional biometric unlock.
